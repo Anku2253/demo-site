@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>FitZone Gym</title>
+  </head>
+
+  <body class="bg-gray-50 text-gray-900">
+    <!-- NAVBAR -->
+    <nav
+      class="flex items-center justify-between p-5 bg-white shadow-md sticky top-0 z-50"
+    >
+      <h1 class="text-3xl font-extrabold text-red-600">FITZONE</h1>
+      <div class="space-x-6 hidden md:block">
+        <a href="#about" class="hover:text-red-500 font-medium">About</a>
+        <a href="#classes" class="hover:text-red-500 font-medium">Classes</a>
+        <a href="#coaches" class="hover:text-red-500 font-medium">Coaches</a>
+        <a href="#contact" class="hover:text-red-500 font-medium">Contact</a>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative">
+      <img
+        src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438"
+        class="w-full h-[80vh] object-cover brightness-75"
+      />
+
+      <div
+        class="absolute inset-0 flex flex-col items-center justify-center text-center text-white p-6"
+      >
+        <h2 class="text-5xl md:text-6xl font-extrabold mb-4 tracking-wide">
+          TRANSFORM YOUR BODY
+        </h2>
+        <p class="text-lg md:text-xl mb-6">
+          Unleash your potential with FitZone's elite training programs.
+        </p>
+        <a
+          href="#contact"
+          class="bg-red-600 hover:bg-red-700 transition px-8 py-3 rounded-full text-xl font-bold"
+        >
+          Join Now
+        </a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-16 px-6 md:px-16">
+      <h3 class="text-4xl font-bold mb-6">Why Choose FitZone?</h3>
+      <p class="text-lg leading-relaxed max-w-3xl">
+        FitZone is more than a gym — it's a community. With top-tier equipment,
+        certified trainers, personalized routines, and an electric atmosphere,
+        we help you achieve your best self.
+      </p>
+
+      <div class="grid md:grid-cols-3 gap-8 mt-10">
+        <div class="p-6 bg-white shadow-lg rounded-xl">
+          <h4 class="text-xl font-bold text-red-600 mb-2">Modern Equipment</h4>
+          <p>Train with premium machines and free weights.</p>
+        </div>
+        <div class="p-6 bg-white shadow-lg rounded-xl">
+          <h4 class="text-xl font-bold text-red-600 mb-2">Expert Trainers</h4>
+          <p>Certified personal coaches to guide you.</p>
+        </div>
+        <div class="p-6 bg-white shadow-lg rounded-xl">
+          <h4 class="text-xl font-bold text-red-600 mb-2">
+            Flexible Memberships
+          </h4>
+          <p>Plans for students, professionals, and athletes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLASSES -->
+    <section id="classes" class="py-16 px-6 md:px-16 bg-gray-100">
+      <h3 class="text-4xl font-bold mb-8">Our Classes</h3>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-xl shadow-md overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1554284126-aa88f22d8b74"
+            class="h-48 w-full object-cover"
+          />
+          <div class="p-5">
+            <h4 class="text-xl font-bold mb-2">Strength Training</h4>
+            <p>Build muscle with guided workouts.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-md overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1"
+            class="h-48 w-full object-cover"
+          />
+          <div class="p-5">
+            <h4 class="text-xl font-bold mb-2">HIIT</h4>
+            <p>Burn calories fast with high-intensity workouts.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-md overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1558611848-3f341f76f0b4"
+            class="h-48 w-full object-cover"
+          />
+          <div class="p-5">
+            <h4 class="text-xl font-bold mb-2">Yoga & Flexibility</h4>
+            <p>Increase mobility and mental calmness.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-16 px-6 md:px-16">
+      <h3 class="text-4xl font-bold mb-6">Contact Us</h3>
+      <p class="text-lg mb-6">Reach out for membership or free trial class.</p>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <div>
+          <p><strong>📍 Address:</strong> Near City Mall, Sector 5</p>
+          <p><strong>📞 Call:</strong> +91 98765 43210</p>
+          <p><strong>🕒 Timings:</strong> 5 AM – 11 PM</p>
+        </div>
+
+        <form class="bg-white p-6 shadow-lg rounded-xl">
+          <input
+            class="w-full p-3 mb-3 border rounded-lg"
+            placeholder="Your Name"
+          />
+          <input
+            class="w-full p-3 mb-3 border rounded-lg"
+            placeholder="Phone Number"
+          />
+          <textarea
+            class="w-full p-3 mb-3 border rounded-lg"
+            placeholder="Message"
+          ></textarea>
+          <button
+            class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-lg"
+          >
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="bg-black text-white text-center py-4 mt-10">
+      © 2025 FitZone Gym — All Rights Reserved
+    </footer>
+  </body>
+</html>
